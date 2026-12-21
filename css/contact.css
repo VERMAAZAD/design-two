@@ -1,0 +1,25 @@
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7vw;
+  background: var(--card);
+}
+form {
+  display: grid;
+  gap: 14px;
+}
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  background: var(--bg);
+  border: 0;
+  border-bottom: 2px solid var(--sage);
+  padding: 12px;
+  width: 100%;
+}
+form .cta {
+  margin: 0;
+  justify-self: start;
+}
